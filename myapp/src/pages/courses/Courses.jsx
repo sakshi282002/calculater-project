@@ -1,21 +1,22 @@
-import React from 'react'
+import React from 'react';
+import { Link } from 'react-router-dom';
 
 const Courses = () => {
   return (
     <>
       <section className='main-container'>
-        
+
         <div className='content'>
-          <h3>Design & Multimedia Course</h3>
+          <h4>Design & Multimedia Course</h4>
           <ul>
-            <li>Graphic Designing</li>
-            <li>Web Designing</li>
-            <li>UI & UX Design</li>
-            <li>2D/3D Animation</li>
-            <li>Motion Graphics</li>
-            <li>Graphics & Web Designing</li>
-            <li>Digital Content Creator</li>
-            <li>Auto CAD</li>
+            <Link to="/graphic">Graphic Designing</Link><br/>
+            <Link to="/web">Web Designing</Link><br/>
+            <Link to="/ui">UI & UX Design</Link><br/>
+            <Link to="/animation">2D/3D Animation</Link><br/>
+            <Link to="/motion">Motion Graphics</Link><br/>
+            <Link to="/graphicweb">Graphics & Web Designing</Link><br/>
+            <Link to="/digital">Digital Content Creator</Link><br/>
+            <Link to="/auto">Auto CAD</Link>
           </ul>
         </div>
 
@@ -25,12 +26,12 @@ const Courses = () => {
         <div className='content'>
           <h3>CMS & Web Technologies Courses</h3>
           <ul>
-            <li>Web Development</li>
-            <li>Full Stack Development</li>
-            <li>MERN Stack</li>
-            <li>MEAN Stack</li>
-            <li>PHP Training</li>
-            <li>Wordpress</li>
+            <Link to="/webdevelop">Web Development</Link><br/>
+            <Link to="/fullstack">Full Stack Development</Link><br/>
+            <Link to="/mern">MERN Stack</Link><br/>
+            <Link to="/mean">MEAN Stack</Link><br/>
+            <Link to="/php">PHP Training</Link><br/>           
+           <Link to="/wordpress">Wordpress</Link>
 
           </ul>
         </div>
@@ -41,10 +42,10 @@ const Courses = () => {
         <div className='content'>
           <h3>Professional Training Courses</h3>
           <ul>
-            <li>Data Science & Business Analytics </li>
-            <li>Data Science & Machine Learning</li>
-            <li>Complelte Cyber Security Course </li>
-            <li>Ethical Hacking</li>
+            <Link to="/datascience">Data Science & Business Analytics </Link><br/>
+            <Link to="/datamachine">Data Science & Machine Learning</Link><br/>
+            <Link to="/cyber">Complelte Cyber Security Course </Link><br/>
+            <Link to="/ethical">Ethical Hacking</Link><br/>
 
 
           </ul>
@@ -54,10 +55,10 @@ const Courses = () => {
         <div className='content'>
           <h3>Digital Marketing Coursses</h3>
           <ul>
-            <li>Digital Marketing </li>
-            <li>Social Media Marketing</li>
-            <li>Complelte Cyber Security Course </li>
-            <li>SEO Course</li>
+            <Link to="/dmarketing">Digital Marketing </Link><br/>
+            <Link to="/social">Social Media Marketing</Link><br/>
+            <Link to="/complelte">Complelte Cyber Security Course </Link><br/>
+            <Link to="/seo">SEO Course</Link>
 
 
           </ul>
@@ -66,8 +67,8 @@ const Courses = () => {
         <div className='content'>
           <h3>Additional Course</h3>
           <ul>
-            <li>System Design & Operating Systems</li>
-            <li>Algorithm & Data Structures in Python</li>
+            <Link to="/system">System Design & Operating Systems</Link><br/>
+            <Link to="/algorithm">Algorithm & Data Structures in Python</Link>
 
 
 
@@ -79,8 +80,10 @@ const Courses = () => {
       </section>
 
 
-    </>
-  )
-}
+      
 
-export default Courses
+
+    </>
+  
+)}
+export default Courses;

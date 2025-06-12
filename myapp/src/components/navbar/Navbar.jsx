@@ -15,7 +15,6 @@ const Navbar = () => {
         <Link to="/"><li>Home</li></Link>
         <Link to="/about"><li>About</li></Link>
         <Link to="/courses"><li>Courses</li></Link>
-        <Link to="/gallery"><li>Gallery</li></Link>
         <Link to="/blogs"><li>Blogs</li></Link>
         <Link to="/career"><li>Career</li></Link>
         <Link to="/contact"><li>Contact</li></Link>
@@ -23,6 +22,8 @@ const Navbar = () => {
       </ul>
       {/* <button>Click here </button> */}
     </div>
+
+    
 
 
 

@@ -58,10 +58,10 @@ const About = () => {
       {/* creative future section here */}
       <CareerSection />
 
-  
-  
+
+
     </>
   )
 }
 
-export default About
+export default About;

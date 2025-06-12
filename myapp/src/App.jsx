@@ -5,9 +5,9 @@ import Home from './pages/home/Home';
 import About from "./pages/about/About";
 import Contact from "./pages/contact/Contact";
 import Blogs from './pages/blogs/Blogs';
-import Gallery from './pages/gallery/Gallery';
 import Career from './pages/career/Career';
 import Courses from './pages/courses/Courses';
+import Graphic from './pages/courses/Graphic';
 import Footer from './components/footer/Footer';
 
 function App() {
@@ -18,7 +18,8 @@ function App() {
         <Route path='/' element={<Home />} />
         <Route path='/about' element={<About />} />
         <Route path='/courses' element={<Courses />} />
-        <Route path='/gallery' element={<Gallery />} />
+        <Route path='/graphic' element={<Graphic />} />
+
         <Route path='/career' element={<Career />} />
         <Route path='/blogs' element={<Blogs />} />
         <Route path='/contact' element={<Contact />} />

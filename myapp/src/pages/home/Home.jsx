@@ -16,7 +16,7 @@ const Home = () => {
           <p className='para'>Get hands-on training in web and graphic design, preparing you for creative roles in the industry.</p>
           <div className='hero-s-btns'>
             <button>Book Demo Class</button>
-            <button>Contact Us</button>
+           <a href='http://localhost:3000/contact'><button>Contact Us</button></a>
           </div>
         </div>
       </section>

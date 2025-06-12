@@ -63,7 +63,7 @@ const Footer = () => {
 
 
           <div className='footer-copyrights'>
-            <p>Copyright ©2024 All rights reserved by ♥ <span>Netcoder Technology</span></p>
+            <p>Copyright ©2024 All rights reserved by ♥ <a href='https://www.netcoder.in/'>Netcoder Technology</a></p>
           </div>
 
           <div className='color'>
